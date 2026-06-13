@@ -1,0 +1,11 @@
+Subject: Urgent: Verify Your Account
+
+Dear User,
+
+We detected unusual activity. Please verify now:
+http://fake-link.com
+
+If not, your account will be blocked.
+
+Thanks,
+Support Team
